@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /backups/
+Disallow: /scripts/
+Disallow: /source-assets/
+
+Sitemap: https://aleksa-art.com/sitemap.xml

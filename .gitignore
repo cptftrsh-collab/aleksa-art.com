@@ -1,0 +1,12 @@
+
+# Lokale Dateien und Zugangsdaten
+.DS_Store
+._*
+_notes/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.openai/
